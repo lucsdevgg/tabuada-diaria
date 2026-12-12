@@ -201,6 +201,20 @@
     *{animation:none !important;transition:none !important}
     html{scroll-behavior:auto}
   }
+
+/* vida-visivel: highlighter stroke sweeps under the title and the
+   streak flame gently pulses, so the notebook first screen moves. */
+header h1{position:relative;display:inline-block}
+header h1::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.32em;z-index:-1;border-radius:3px;
+ background:var(--marcatexto);transform-origin:0 50%;
+ animation:tab-marca 3.2s ease-in-out infinite}
+@keyframes tab-marca{0%,100%{transform:scaleX(.25);opacity:.55}50%{transform:scaleX(1);opacity:1}}
+.streak-bar .stat:first-child .num{animation:tab-pulso 2.4s ease-in-out infinite}
+@keyframes tab-pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+@media (prefers-reduced-motion: reduce){
+  header h1::after,.streak-bar .stat:first-child .num{animation:none!important}
+}
+
 </style>
 </head>
 <body>
