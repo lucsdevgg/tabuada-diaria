@@ -211,6 +211,10 @@ header h1::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height
 @keyframes tab-marca{0%,100%{transform:scaleX(.25);opacity:.55}50%{transform:scaleX(1);opacity:1}}
 .streak-bar .stat:first-child .num{animation:tab-pulso 2.4s ease-in-out infinite}
 @keyframes tab-pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+@media (prefers-reduced-motion: no-preference){
+  /* signature loops never depend on a JS release class */
+  header h1::after,.streak-bar .stat:first-child .num{animation-play-state:running}
+}
 @media (prefers-reduced-motion: reduce){
   header h1::after,.streak-bar .stat:first-child .num{animation:none!important}
 }
