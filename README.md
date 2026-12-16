@@ -2,10 +2,10 @@
 
 # 🧮 Daily Times Tables
 
-[![tests](https://github.com/lucasgabrieldevgg/tabuada-diaria/actions/workflows/ci.yml/badge.svg)](https://github.com/lucasgabrieldevgg/tabuada-diaria/actions/workflows/ci.yml)
+[![tests](https://github.com/lucsdevgg/tabuada-diaria/actions/workflows/ci.yml/badge.svg)](https://github.com/lucsdevgg/tabuada-diaria/actions/workflows/ci.yml)
 
 ## 🌐 Try it now
-**https://lucasgabrieldevgg.github.io/tabuada-diaria/** — free, no account, works offline. Everything is saved in your browser.
+**https://lucsdevgg.github.io/tabuada-diaria/** — free, no account, works offline. Everything is saved in your browser.
 
 > A math notebook that studies with you every day: the 36 multiplications (from 2×2 to 9×9), flashcards that insist on the ones you miss, a quiz with a ⭐ mastery system, a beat-the-clock challenge and a 7-day plan — with teacher's tricks highlighted in yellow.
 
