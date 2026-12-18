@@ -1,0 +1,7 @@
+# Tabuada Diária
+
+> Estude a multiplicação todo dia: flashcards, quiz, desafio contra o relógio e plano de 7 dias. Funciona offline.
+
+- Site: https://tabuada-diaria.vercel.app
+- Source: https://github.com/lucsdevgg/tabuada-diaria
+- Privacy: https://tabuada-diaria.vercel.app/privacy.html
